@@ -1,0 +1,600 @@
+{
+  "corrections": [
+    {
+      "leadId": "6b1c5c19c3c2b6dd1af6339a",
+      "phoneHash": "6eb95095853b55f79984f460bdc024686f6b7cde42c4fb4e7ecd360eea886dac",
+      "managerId": "dylan",
+      "reason": "Dylan was already calling this seller. The original Slack mention of Jack does not add a second manager."
+    }
+  ],
+  "assignments": [
+    {
+      "leadId": "6af602961ea43f242b4439eb",
+      "phoneHash": "a53ab194dcd736e3134ec0e3775052e32da08c78889b8af03dbfea3626d8b959",
+      "managerId": "dylan",
+      "at": "1794507520.136699"
+    },
+    {
+      "leadId": "6af60d14ec3218ee812444ed",
+      "phoneHash": "5aadbc80ed3314d4fdf28c770d064b20e9b45d73a98fbedd9b9daa1c627ec6c5",
+      "managerId": "dylan",
+      "at": "1794510208.743759"
+    },
+    {
+      "leadId": "6af615456a71677786ca12a7",
+      "phoneHash": "942b426ddc24b5cdbd2e4e7720b235a03323845f9a451a148d18f2fcb9e779fc",
+      "managerId": "dylan",
+      "at": "1794512286.010959"
+    },
+    {
+      "leadId": "6af62fe3359e03f2a5029328",
+      "phoneHash": "5404c71f328a950dd42ef83a15e579f56e1ef56594e5c80fb95d2516322cdd91",
+      "managerId": "dylan",
+      "at": "1794519150.358099"
+    },
+    {
+      "leadId": "6af639255a76caf11adb9188",
+      "phoneHash": "3bb4ba792fa380dad83af7fb2868a238207471f9e82868838fd744b36d49daef",
+      "managerId": "jack",
+      "at": "1794521530.196109"
+    },
+    {
+      "leadId": "6af7366dd480036fc346af00",
+      "phoneHash": "b5fec3a9fa58ea3a0b31a0c86f0fc3f424068d104ace088944efa0be4588fa39",
+      "managerId": "jack",
+      "at": "1794586349.902289"
+    },
+    {
+      "leadId": "6af745301bec4552b9448935",
+      "phoneHash": "7d1e1d92a25c7f8f627a27ee13b051fc4dae262db9ef86cea1833520fcd2cdac",
+      "managerId": "dylan",
+      "at": "1794590106.175269"
+    },
+    {
+      "leadId": "6af7896238f5b7d004c2b663",
+      "phoneHash": "b23f24f6a6cf5fb1f8791e0c361b4117b886b74289fe7ca94113e818006436c4",
+      "managerId": "jack",
+      "at": "1794607546.173699"
+    },
+    {
+      "leadId": "6afb205bbd798c90a1566c24",
+      "phoneHash": "3b954982db8f14d6bad724872fd02220dc51f4db7def90cd42aa4ec715dcc3f6",
+      "managerId": "dylan",
+      "at": "1794842916.090979"
+    },
+    {
+      "leadId": "6afb43f6aba720d8066f9745",
+      "phoneHash": "fc7021d5881ecefdeb5b649239c51178b485dad1c14e8b11b8557d62fc9c13e2",
+      "managerId": "jack",
+      "at": "1794852065.873969"
+    },
+    {
+      "leadId": "6afb49f90c86080746556b0b",
+      "phoneHash": "2e34c6a348d9788242fe8160b22d02d69966b62e982f28c094c68a9c011f5f6d",
+      "managerId": "dylan",
+      "at": "1794853487.764539"
+    },
+    {
+      "leadId": "6afcaf62edcf8e6add31dc46",
+      "phoneHash": "3f7e513d9628700a8671003c13fc93db53d320e2e728fc7cf4ad95820883d2dc",
+      "managerId": "jack",
+      "at": "1794944987.513369"
+    },
+    {
+      "leadId": "6afe06c8da33da6cb50e3fec",
+      "phoneHash": "f41ca172b025ccb52197dddc2b1397b888adfa55f7e5176b969f1c70458438ac",
+      "managerId": "dylan",
+      "at": "1795032862.620759"
+    },
+    {
+      "leadId": "6afe1099bb1745a015a85d0a",
+      "phoneHash": "0ac524c648041990bae619c0eba155cad1d455a5135ae72f0d6b223b5bf20fed",
+      "managerId": "dylan",
+      "at": "1795035387.731469"
+    },
+    {
+      "leadId": "6afe1257a5bac77779f931f0",
+      "phoneHash": "c48aac27e79e6ca74efef7e1b1923ee7836cf7ba6a97ae1885fbcbfbd5efc6d9",
+      "managerId": "dylan",
+      "at": "1795035871.492139"
+    },
+    {
+      "leadId": "6aff19985f97a25955dd2461",
+      "phoneHash": "248cc43b8df6a860de43df08f9224d2a15a079617671ba9fb3d24e3a39f49a54",
+      "managerId": "dylan",
+      "at": "1795103222.170629"
+    },
+    {
+      "leadId": "6aff1cf9eda35fc05a0b550f",
+      "phoneHash": "6d279999695cf103723a490b21344f0a491d085feedd2a75fae236453500423d",
+      "managerId": "dylan",
+      "at": "1795104511.249769"
+    },
+    {
+      "leadId": "6aff23abb50c700a4d775de8",
+      "phoneHash": "e37be33068238c91b01657683d5215a16a8ed75eec0396c5ea4110aa8be352f8",
+      "managerId": "dylan",
+      "at": "1795105843.784459"
+    },
+    {
+      "leadId": "6aff434c9ea58493e0562864",
+      "phoneHash": "6b58814e1a64832f7dc9b9171cc15035477d35eea3bd125098b2f9f51989aea8",
+      "managerId": "dylan",
+      "at": "1795113923.965109"
+    },
+    {
+      "leadId": "6aff57928e168b078994eca7",
+      "phoneHash": "b48477499a0eb0bf309d042e82f5414d46182fec77d0c43e2efb11e341c76864",
+      "managerId": "dylan",
+      "at": "1795119092.366429"
+    },
+    {
+      "leadId": "6aff5a039ea58493e059f495",
+      "phoneHash": "70fb65574a88c0744014468d7abbebfc6be7551daebda6b0a34f55612236e290",
+      "managerId": "dylan",
+      "at": "1795119745.226309"
+    },
+    {
+      "leadId": "6b0074ba23975a67bb2595ac",
+      "phoneHash": "6a27ce6215bba8d2578baf3955476b97af0224e0506857db5c386226d0c478ef",
+      "managerId": "dylan",
+      "at": "1795192096.351289"
+    },
+    {
+      "leadId": "6b0076ed2bbda2e5be266801",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1795192636.002569"
+    },
+    {
+      "leadId": "6b007da7e62b6d92f717f234",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1795194433.286979"
+    },
+    {
+      "leadId": "6b009d1d6d9ce29ba14eb623",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1795202422.667529"
+    },
+    {
+      "leadId": "6b00a32763fa8dba8055c550",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1795204020.781759"
+    },
+    {
+      "leadId": "6b008b3fb2af1a4979c55b2b",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1795230030.638289"
+    },
+    {
+      "leadId": "6b045f193967bf08378d942e",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1795448692.104699"
+    },
+    {
+      "leadId": "6b0479859ff8a66f0641299e",
+      "phoneHash": "8a119d69bbd3871706a79bf8c081d1ab319e8d5bc69cf6705cd0162be6ed8d0d",
+      "managerId": "dylan",
+      "at": "1795455466.111709"
+    },
+    {
+      "leadId": "6b049c0b74a24e06adca0084",
+      "phoneHash": "92a35338395e12ef30f61479d38ed268d503c2afdde8d7bac847206aa3362ffe",
+      "managerId": "dylan",
+      "at": "1795464340.712309"
+    },
+    {
+      "leadId": "6b049ef7ca03d8a454812574",
+      "phoneHash": "b2b663c877289627093ba1bd8d4189602bc3c5087cbf6d50769f3bae5d2f719e",
+      "managerId": "dylan",
+      "at": "1795465044.778529"
+    },
+    {
+      "leadId": "6b04a716cae8df5ad5f0c3c4",
+      "phoneHash": "5ecebf44e727ceb0916729a2c69cf8b05d6fa88f9e58fd46f2bd8f5a1654ab93",
+      "managerId": "dylan",
+      "at": "1795467133.672949"
+    },
+    {
+      "leadId": "6b05a7c4d7cef9c097c536f4",
+      "phoneHash": "1a4640b2d65143cbb470be1cb18af1cb0693dc1c0a0ee6404b2637e20148e8a9",
+      "managerId": "dylan",
+      "at": "1795532889.170359"
+    },
+    {
+      "leadId": "6b05b05628bd54871c6d9476",
+      "phoneHash": "9394fcdce9429f4fcfc3b61c4588f3c436a7280676a34169ddd6d7684c665b2f",
+      "managerId": "dylan",
+      "at": "1795535016.894579"
+    },
+    {
+      "leadId": "6b05b3d28083172a8c50bca6",
+      "phoneHash": "9de28dbc2247e8d916ae08dea164b6b5a516bf2f6514de7b81da2cf0fb381452",
+      "managerId": "dylan",
+      "at": "1795535930.748289"
+    },
+    {
+      "leadId": "6b05bb20c9bec182ed3b6fd7",
+      "phoneHash": "fd8a22e68ba4a7e28ef90a9a0a004094ad0d828bcc6157c6ff2bc93213f8d369",
+      "managerId": "dylan",
+      "at": "1795537804.369489"
+    },
+    {
+      "leadId": "6b05e7e35a525023dec463f5",
+      "phoneHash": "b747d0ac5f374803824f9e72af2cc50f476227fad7bf33bc5e89c43d31142fc0",
+      "managerId": "dylan",
+      "at": "1795549287.478299"
+    },
+    {
+      "leadId": "6b06fee61ff714b396f7efcf",
+      "phoneHash": "d0b463c0273310f9b41d7664787babb2b63d7309b7b0bbfbaea5487293c743a4",
+      "managerId": "dylan",
+      "at": "1795620685.731489"
+    },
+    {
+      "leadId": "6b071c4eb3db56e62f4552ad",
+      "phoneHash": "7fa82150cdca2859abcb4c1183c8665b32c80ae4f737d51992b21cec7e9fd3e4",
+      "managerId": "dylan",
+      "at": "1795628286.359049"
+    },
+    {
+      "leadId": "6b0736a4502a91ae058f3beb",
+      "phoneHash": "1dc677b27255f23e5cecc35c26abe6cdb63443bbb39ef806280c5579d04219c6",
+      "managerId": "dylan",
+      "at": "1795634978.278259"
+    },
+    {
+      "leadId": "6b073b546d5699a641aeeee5",
+      "phoneHash": "a613cf0c2da575bc8a1680a33b5781ee3ab6577a60b751a2f7e652d2c66421e0",
+      "managerId": "dylan",
+      "at": "1795636165.888649"
+    },
+    {
+      "leadId": "6b073d21f423565190b6a728",
+      "phoneHash": "327031343b6a51fbc6404ff7d0c748df0192f142e234c4c85513ef6ea5288aea",
+      "managerId": "dylan",
+      "at": "1795636627.913149"
+    },
+    {
+      "leadId": "6b06ec365b5b5e44225202c0",
+      "phoneHash": "f859798e50ccd4d7e2e0dba000f951a6353cc9e03aa9fc663bde64d8acc8046b",
+      "managerId": "dylan",
+      "at": "1795661808.233909"
+    },
+    {
+      "leadId": "6b09a3a532cd5fffe2bbd7e9",
+      "phoneHash": "7b6019f847531cff22c4e11722c3c78ae71aaccc057ecdb896f0a129adcbbf2e",
+      "managerId": "dylan",
+      "at": "1795794146.265359"
+    },
+    {
+      "leadId": "6b09a8e038f1b2591e9605ed",
+      "phoneHash": "207675e0795d0bbd904f7468af1d695ff415533fde2ee7fead6051d996f0dc5d",
+      "managerId": "dylan",
+      "at": "1795795613.333579"
+    },
+    {
+      "leadId": "6b09b81b68e07dd874643160",
+      "phoneHash": "eb43081208b0d5a982e8511461e2db9ce56d5f9ae291edc709ccbb39d0a9be54",
+      "managerId": "dylan",
+      "at": "1795799192.398019"
+    },
+    {
+      "leadId": "6b09d073c6ceeaf56d8947b8",
+      "phoneHash": "60c9dda57da218dbd41465fe5b289cbd1e1edc37aa734be9def87b35cf0ba9c1",
+      "managerId": "dylan",
+      "at": "1795805407.571999"
+    },
+    {
+      "leadId": "6b09d6c6c8e4ee70078ac59a",
+      "phoneHash": "2ede7b01fa494ff8db57dff5b0d92103c3dde6f1f82b381bc80e7846c18df435",
+      "managerId": "dylan",
+      "at": "1795807044.811039"
+    },
+    {
+      "leadId": "6b0a01fcd4f5c9372d5b846d",
+      "phoneHash": "94f22a83304de1c8ccf4868cdc52e4acd6d5411d6b6fcfff024af68891c01762",
+      "managerId": "dylan",
+      "at": "1795818086.824799"
+    },
+    {
+      "leadId": "6b0dc19129a9ac4e0458878b",
+      "phoneHash": "9d4b403798f4f7c9f59cc81628f350335e04636082a7404e7fe704d6ace22b6c",
+      "managerId": "dylan",
+      "at": "1796063752.250619"
+    },
+    {
+      "leadId": "6b0dead9f0a2cd78697d8b97",
+      "phoneHash": "74bc8de75c195814d2cbd79d9d720c762a80f8c349fcc9e6c6ef86e25878c281",
+      "managerId": "dylan",
+      "at": "1796074362.718529"
+    },
+    {
+      "leadId": "6b0ee3b375e7cf000c9af7cc",
+      "phoneHash": "41ab547722f75747d05ff42261a06e599c232b6f5907a6fb10a5035322b0ea77",
+      "managerId": "dylan",
+      "at": "1796138015.897749"
+    },
+    {
+      "leadId": "6b0eea5e87e1fb4bdf9aca7d",
+      "phoneHash": "5206221f50aeccdd00c49b884345f889ed31c1f2f5b9399f1a8e2d2a33278735",
+      "managerId": "dylan",
+      "at": "1796139731.582859"
+    },
+    {
+      "leadId": "6b0eeeef82b092016e7a7e6f",
+      "phoneHash": "b930ceea5590b545c3fb1f771ea0630650e074e40ea6854c6e2b6abe11c6bc19",
+      "managerId": "dylan",
+      "at": "1796141299.661339"
+    },
+    {
+      "leadId": "6b0ef1bb4b576f689819ad56",
+      "phoneHash": "e273e48cce62740e232438877a830e8d9e297eb26c8a31b30cf99f95c544bca6",
+      "managerId": "dylan",
+      "at": "1796141593.580569"
+    },
+    {
+      "leadId": "6b0f1f0638f0ca4a38feb2a2",
+      "phoneHash": "d04c78b88024753b447cfae222114262e8087646bc6cc8529512850dcdd11240",
+      "managerId": "dylan",
+      "at": "1796153177.716739"
+    },
+    {
+      "leadId": "6b0f2c009fac6008ca66bc4c",
+      "phoneHash": "1bb22ed520b6d4944ef2988e15766d33f36ada042158de74f856a8ceff4eff15",
+      "managerId": "dylan",
+      "at": "1796156533.798109"
+    },
+    {
+      "leadId": "6b0f427887e1fb4bdfa8f74a",
+      "phoneHash": "b3ac8e7d74e9da81ac475689d58d587357c6098d872a65117fc6d4d94d5c59c8",
+      "managerId": "dylan",
+      "at": "1796162299.196279"
+    },
+    {
+      "leadId": "6b0f1ac49ac02531b28564fb",
+      "phoneHash": "857841c56fab92c0e66ec168de702ed1991f481dc5934be3b5c73d2587ef8a64",
+      "managerId": "dylan",
+      "at": "1796180407.743119"
+    },
+    {
+      "leadId": "6b1037809e513bf7459e6c31",
+      "phoneHash": "d357adc2b45fb3406ec1f13e7a0dae5a5b95839048c2de254483c6239ba792e6",
+      "managerId": "dylan",
+      "at": "1796224997.490939"
+    },
+    {
+      "leadId": "6b1037ea5ba9496f592ffc26",
+      "phoneHash": "0f9ba531a68f08e4fc5b9f3ea8412f1c33cef5d0a39f76880e58c6d1e7f2e12b",
+      "managerId": "dylan",
+      "at": "1796225123.929919"
+    },
+    {
+      "leadId": "6b104ff2d1f866584eb4b96d",
+      "phoneHash": "3f3c6ef64fe0a3ba3faa29ec6f1669892162f6d24fb74136bda6abd165c37d29",
+      "managerId": "dylan",
+      "at": "1796231230.825979"
+    },
+    {
+      "leadId": "6b106267b9453ca5fc226309",
+      "phoneHash": "e84a0b66f5df8f8c74315b32febb29c7c577f0425236085ecf3bb5bacc3a9c09",
+      "managerId": "dylan",
+      "at": "1796235974.041559"
+    },
+    {
+      "leadId": "6b108716b7c4f8b91f2f8ebf",
+      "phoneHash": "ce1b60bd33c85e7cd41831be9bee5d436d423864c2a9d28a90530d2b1f1e4221",
+      "managerId": "dylan",
+      "at": "1796245382.882819"
+    },
+    {
+      "leadId": "6b1091f3b9123263c02bd6c0",
+      "phoneHash": "314c4dd0163d8718958b418f5b0a3c2689e18e7ed768660cc508e2e79648d0c2",
+      "managerId": "dylan",
+      "at": "1796248151.982939"
+    },
+    {
+      "leadId": "6b11a0a7f49b1c1dbb18dc11",
+      "phoneHash": "03d1e8e5ef3843a224c31632b6eddef1c155c5fc7a7945ec876d84a96aa65bbd",
+      "managerId": "dylan",
+      "at": "1796317452.254589"
+    },
+    {
+      "leadId": "6b11a396aa30948b3ff68774",
+      "phoneHash": "4d99e1f0c265501d92ef46426400c38353a0a60f3e49a9746f5e63cc59bb0c75",
+      "managerId": "dylan",
+      "at": "1796318219.473329"
+    },
+    {
+      "leadId": "6b11c6a53f02d8861717bf6e",
+      "phoneHash": "da020f6b7e1446892fb3365ddf3d12509a8bf02fa8a80f0f8525fd3659b76885",
+      "managerId": "dylan",
+      "at": "1796327209.249179"
+    },
+    {
+      "leadId": "6b12de7e014598cb220a0f3e",
+      "phoneHash": "e2372e339d8007f26be5afb7dd3a0e6a02548a0da6fddd8b49224d78821eda10",
+      "managerId": "dylan",
+      "at": "1796398818.541879"
+    },
+    {
+      "leadId": "6b12df27383464eaff390649",
+      "phoneHash": "a7195d2cd2bfcc20a0df6147c91f70b7304627f3049e22009d96ad72bac51ad0",
+      "managerId": "dylan",
+      "at": "1796398978.807879"
+    },
+    {
+      "leadId": "6b131551474750d0f6cd9622",
+      "phoneHash": "ea27dcd41ed49bb25f1714a7c22fc927e6f1828a376a92167743899cdd2129af",
+      "managerId": "dylan",
+      "at": "1796412870.276539"
+    },
+    {
+      "leadId": "6b133ebe22b3ee6466528325",
+      "phoneHash": "91fa607981fc8d7fce9ff1a2e2262401d98ea963beb5bf05b524451282bf77ed",
+      "managerId": "dylan",
+      "at": "1796423489.412459"
+    },
+    {
+      "leadId": "6b14c5e143b77f2d89a22b34",
+      "phoneHash": "34ef6d29f8a52a75e3d09a4aa5889f0b6addf140139be7105f298aa67b12cea1",
+      "managerId": "dylan",
+      "at": "1796523599.367649"
+    },
+    {
+      "leadId": "6b16e69b7bc43c28e207bb5b",
+      "phoneHash": "79ae658ad1851a8580278739064abcf1a5aba5a3de2e9a0f35e9f200d191cf1b",
+      "managerId": "dylan",
+      "at": "1796663113.101279"
+    },
+    {
+      "leadId": "6b16fe3341c805c0a40935b2",
+      "phoneHash": "749dad5b73e5d3e5649948c072d0cb8c7bfcf611d3ed687ff2948ddaddcaa4cc",
+      "managerId": "dylan",
+      "at": "1796669066.826639"
+    },
+    {
+      "leadId": "6b170071e35654d7fd3e96ca",
+      "phoneHash": "",
+      "managerId": "dylan",
+      "at": "1796669680.129179"
+    },
+    {
+      "leadId": "6b1704521419197c33b60083",
+      "phoneHash": "39a0eb2d82c0b6428a0c82bd36018974ded134fe213b8dc2888577b82c86f6f8",
+      "managerId": "dylan",
+      "at": "1796670682.902439"
+    },
+    {
+      "leadId": "6b1710d3ddb5a76e22d05223",
+      "phoneHash": "a084c3a201f5098ca951f986cc862c56a98a422035dda0f253b361f54d2376e0",
+      "managerId": "dylan",
+      "at": "1796673885.974909"
+    },
+    {
+      "leadId": "6b18216bd7aaeb91c15c9c96",
+      "phoneHash": "24d750586e9fb2a7cdd17f1eb33136e4b9277fe039bb0eaff04f467b00f8c7b9",
+      "managerId": "dylan",
+      "at": "1796743654.503869"
+    },
+    {
+      "leadId": "6b1826ef4257010b5eab5782",
+      "phoneHash": "8b21af81ae16dc23aeefcde3a040b048ce00bd1668abf1a358d5ab20705f10c7",
+      "managerId": "dylan",
+      "at": "1796745212.088719"
+    },
+    {
+      "leadId": "6b19a63ea6a80262b51b3030",
+      "phoneHash": "8c97d90ff50ab48fff5cc4d1935284cdf67d1b3c1cfe5e8396f48ea6bffe1134",
+      "managerId": "dylan",
+      "at": "1796843241.933489"
+    },
+    {
+      "leadId": "6b19ac0672428f77eb675faa",
+      "phoneHash": "0b009172418cb07979831d5a9e67a3a90cdfcdf9b654e27e026b6bf09dce7da0",
+      "managerId": "dylan",
+      "at": "1796844784.327499"
+    },
+    {
+      "leadId": "6b19ae1f987e25ea01944512",
+      "phoneHash": "f7516f2cf5146d93aa750b418c50e84a31ac273263dcedb1eeeb090e0ac38219",
+      "managerId": "dylan",
+      "at": "1796845185.876899"
+    },
+    {
+      "leadId": "6b19bbfda9a7631507338b1b",
+      "phoneHash": "585b4975844fe27726c74049f41e01e800d488377be189c76f7c5f5a84bc2f4d",
+      "managerId": "dylan",
+      "at": "1796848752.205399"
+    },
+    {
+      "leadId": "6b1ac0aae315b14f20b3298c",
+      "phoneHash": "45c96eb90fa0009103a56ce90205b801a4de42e208052633a95613c956852137",
+      "managerId": "dylan",
+      "at": "1796915492.276969"
+    },
+    {
+      "leadId": "6b1ac7f04704d1d6d03b5619",
+      "phoneHash": "045e6ae6445ebd5f0c9f4b2b08601c82419b745e2b9ac13cd634973be04f5c19",
+      "managerId": "dylan",
+      "at": "1796917465.440839"
+    },
+    {
+      "leadId": "6b1af66ae584c40ac6d566ee",
+      "phoneHash": "d0740ec1928e7e0d18c7ff985d64ee68838132becb6e2653cdfbf4424d729852",
+      "managerId": "jack",
+      "at": "1796929366.914379"
+    },
+    {
+      "leadId": "",
+      "phoneHash": "1a8e3b6ffe4eefeb315cc518933f2e99b0c8818de713f43574c6901cfd9e3179",
+      "managerId": "dylan",
+      "at": "1796937807.470969"
+    },
+    {
+      "leadId": "6b1adb068fee33475f19afbb",
+      "phoneHash": "4f091cc2e26e06a38a812aeadee6caa144f62685ec0cbfe78e7ea52e030d6cf5",
+      "managerId": "dylan",
+      "at": "1796957949.236149"
+    },
+    {
+      "leadId": "6b1c27a1e1b696b3ae196eca",
+      "phoneHash": "2e8babd32545f55a1f14fc60c4bd492c29b72cfa0e3b2ea864468dea2992dd57",
+      "managerId": "jack",
+      "at": "1797007484.495479"
+    },
+    {
+      "leadId": "",
+      "phoneHash": "621e0891a569477b3e6dc0d21179c43369ab0066d894cc5e11cf0d60a313eb91",
+      "managerId": "dylan",
+      "at": "1797015869.898389"
+    },
+    {
+      "leadId": "",
+      "phoneHash": "7060e66e63b741d47d419822459de6b9588e63b4a58bfd4bdf0718e15efcd2eb",
+      "managerId": "dylan",
+      "at": "1797020723.574129"
+    },
+    {
+      "leadId": "6b1c5c19c3c2b6dd1af6339a",
+      "phoneHash": "6eb95095853b55f79984f460bdc024686f6b7cde42c4fb4e7ecd360eea886dac",
+      "managerId": "dylan",
+      "at": "1797021101.537969"
+    },
+    {
+      "leadId": "6b202b3410fd95d1efc9fc6a",
+      "phoneHash": "62d58069fd0a8e09ced69c770d09a47ee538328343f4125ef90a7c7729b933c7",
+      "managerId": "jack",
+      "at": "1797270584.316889"
+    },
+    {
+      "leadId": "",
+      "phoneHash": "31dff3ba206153a2e54796fb617137361791886be759704b6824422eeaf3d4ed",
+      "managerId": "dylan",
+      "at": "1797272731.235899"
+    },
+    {
+      "leadId": "6b203ceb4da70983b8747860",
+      "phoneHash": "b852afe3c401e16991502ae9e1292ea8d477da17de1cefa61ec9a1e60b7e8150",
+      "managerId": "jack",
+      "at": "1797275157.969209"
+    },
+    {
+      "leadId": "",
+      "phoneHash": "2a07fe59414d37a9c3fc3aff6d8038970595400e9bdffff0d3df1a78f812e5e5",
+      "managerId": "dylan",
+      "at": "1797276033.511569"
+    },
+    {
+      "leadId": "6b2044807e58e5610a7e99e2",
+      "phoneHash": "3375d0f348b85048f043ae370fdbc53dc5e25d5a9802f34e1c018cbdd59afa9b",
+      "managerId": "jack",
+      "at": "1797276977.723219"
+    }
+  ]
+}
